@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script src="https://kit.fontawesome.com/1fc82abea3.js" crossorigin="anonymous"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="style.css">
+    <title>Ecom project</title>
+</head>
+<body>
+
+    <header>
+
+        <h1>Shop<span>Zone</span></h1>
+
+        <ul class="navigation-links">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#products">Products</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+
+        <button><i class="fa-solid fa-cart-arrow-down" ></i> cart</button>
+    </header>
+
+
+
+    <section class="home" id="home">
+        
+        <div class="home-info">
+            <h4>NEW ARIVALS 2026</h4>
+            <h1>Shop Smart ,<br>
+            Live <span>Better.</span></h1>
+            
+            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Veritatis, nostrum dignissimos? Enim unde placeat eum. Sunt ipsum quam cumque odio?</p>
+            <div class="home-buttons">
+                <a href="" class="shop-now" >shop now</a>
+                <a href="" class="brows" >brows categories</a>
+            </div>
+        </div>
+
+        <img src="home image.png" alt="home-img" class="home-img">
+
+    </section>
+
+
+    <section class="products" id="products">
+        <div class="products-intro">
+            <h1>our products</h1>
+            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Quibusdam, cumque!</p>
+        </div>
+
+        <div class="product-adding">
+            <div class="new-product">
+                <h1><span>+</span> add new products</h1>
+                    <label for="product-name">Product Title</label>
+                        <input type="text" id="product-name" placeholder="eg :wireless headphones">
+                    <label for="product-price">Price ($)</label>
+                        <input type="text" id="product-price" placeholder="eg :49.99">
+                    <label for="product-img">Image url</label>
+                        <input type="text" id="product-img" placeholder="https://......">
+                <button id="add-product">add product</button>
+            </div>
+            <div class="product-container" id="product-container"></div>
+        </div>
+    </section>
+    
+
+
+
+    <script src="script.js"> </script>
+</body>
+</html>
